@@ -1,5 +1,7 @@
 # Fastfetch Personal Configuration
 
+![Fastfetch Custom Setup](screenshot.png)
+
 Custom fastfetch configuration featuring minimalist system info modules, colored Nerdfonts icons, and custom kitty-direct image logos.
 
 ## Quick path
