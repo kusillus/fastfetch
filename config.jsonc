@@ -1,0 +1,62 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "display": {
+    "key": {
+      "width": 10
+    },
+    "size": {
+      "binaryPrefix": "jedec"
+    },
+    "separator": ""
+  },
+  "logo": {
+    "type": "kitty-direct",
+    "source": "~/.config/fastfetch/logo/asset_4.png",
+    "width": 20,
+    "height": 10
+  },
+  "modules": [
+    "break",
+    {
+      "type": "os",
+      "key": "󰨡 OS",
+      "keyColor": "yellow",
+      "format": "{name}"
+    },
+    {
+      "type": "command",
+      "key": "󰄛 USER",
+      "keyColor": "blue",
+      "text": "echo $USER"
+    },
+    {
+      "type": "cpu",
+      "key": " CPU",
+      "keyColor": "red",
+      "format": "{name}"
+    },
+    {
+      "type": "memory",
+      "key": " RAM",
+      "keyColor": "yellow",
+      "format": "{used} / {total}"
+    },
+    {
+      "type": "disk",
+      "key": " M2",
+      "keyColor": "cyan",
+      "folders": "/",
+      "format": "{size-used} / {size-total} ({size-percentage})"      
+    },
+    {
+      "type": "uptime",
+      "key": " UP",
+      "keyColor": "green"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[33m󰮯 \u001b[32m󰊠 \u001b[34m󰊠 \u001b[31m󰊠 \u001b[36m󰊠 \u001b[35m󰊠 \u001b[37m󰊠 \u001b[97m󰊠"
+    }
+  ]
+}
