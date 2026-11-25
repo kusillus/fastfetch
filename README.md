@@ -1,23 +1,30 @@
-# Fastfetch Personal Configuration
+# fastfetch-dotfiles
 
 ![Fastfetch Custom Setup](screenshot.png)
 
-Custom fastfetch configuration featuring minimalist system info modules, colored Nerdfonts icons, and custom kitty-direct image logos.
+Personal fastfetch configuration featuring minimalist system info modules, colored Nerdfonts icons, and custom kitty-direct image logos.
 
 ## Quick path
 
 To set up this configuration on your machine:
 
-1. Copy this repository to your fastfetch configuration directory:
+1. Clone the repository and symlink it into your fastfetch configuration directory (edits in the repo apply immediately):
    ```bash
+   git clone git@github.com:kusillus/fastfetch-dotfiles.git ~/Code/fastfetch-dotfiles
    mkdir -p ~/.config/fastfetch
-   cp config.jsonc ~/.config/fastfetch/
-   cp -r logo ~/.config/fastfetch/
+   ln -sfn ~/Code/fastfetch-dotfiles/config.jsonc ~/.config/fastfetch/config.jsonc
+   ln -sfn ~/Code/fastfetch-dotfiles/logo ~/.config/fastfetch/logo
    ```
 2. Verify you have a terminal that supports kitty-direct graphics (e.g., Kitty, WezTerm) and has Nerdfonts installed.
 3. Run fastfetch to see the customized layout:
    ```bash
    fastfetch
+   ```
+4. Optional: show it on every new Kitty window by adding this to `~/.zshrc`:
+   ```bash
+   if [[ $TERM == xterm-kitty ]] && (( $+commands[fastfetch] )); then
+     fastfetch
+   fi
    ```
 
 ## Details
